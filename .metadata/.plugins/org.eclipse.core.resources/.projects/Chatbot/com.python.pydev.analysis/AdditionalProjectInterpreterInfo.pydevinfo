@@ -1,0 +1,83 @@
+-- VERSION_5
+-- START DISKCACHE_3
+/Users/siddharthasingh/Desktop/Winter_Project/.metadata/.plugins/org.eclipse.core.resources/.projects/Chatbot/com.python.pydev.analysis/v2_indexcache
+services.extractors|1766631089968817683|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/extractors.py
+controller|1766631131803508822|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/controller.py
+view|1766632555912943520|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/view.py
+services.graphrag_service|1766631058502199255|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/graphrag_service.py
+main|1766631141708159536|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/main.py
+model|1766631106266351819|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/model.py
+services.__init__|1766632555900450019|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/__init__.py
+services.openai_service|1766631006019779065|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/openai_service.py
+-- END DISKCACHE
+-- START DICTIONARY
+27
+8=services.extractors
+15=OpenAIService
+10=services.graphrag_service
+24=DocumentQAModel._cleanup_graph
+12=main
+25=GraphRAGService.__init__
+9=/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/graphrag_service.py
+27=ChatController.__init__
+11=/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/main.py
+4=view
+5=/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/model.py
+18=DocumentQAModel
+6=model
+19=CLIView
+1=/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/controller.py
+13=/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/openai_service.py
+2=controller
+21=OpenAIService.__init__
+26=GraphRAGService.build
+20=DocumentQAModel.__init__
+23=DocumentQAModel.regenerate_graph
+22=DocumentQAModel.load
+14=services.openai_service
+16=GraphRAGService
+17=ChatController
+3=/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/view.py
+7=/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/extractors.py
+-- END DICTIONARY
+-- START TREE 1
+7
+cha|1|ChatController!1^1#7*17@
+cli|1|CLIView!3^1#7*33@
+doc|1|DocumentQAModel!5^13#7*49@
+ext|3|extract_pdf_text_and_images!7^17#5*66@extract_docx_text!7^11#5*66@extract_pdf_text_fallback!7^38#5*66@
+gra|1|GraphRAGService!9^6#7*81@
+mai|1|main!11^8#5*98@
+ope|1|OpenAIService!13^8#7*113@
+-- END TREE
+-- START TREE 2
+28
+__i|4|__init__!15&13^9#9*114@__init__!16&9^7#9*82@__init__!17&1^2#9*18@__init__!18&5^14#9*50@
+_cl|1|_cleanup_graph!18&5^92#9*50@
+_ha|1|_handle_command!17&1^31#9*18@
+_im|1|_image_to_base64!15&13^13#9*114@
+ans|2|answer!15&13^18#9*114@answer!19&3^14#9*34@
+ask|1|ask!18&5^60#9*50@
+bui|1|build!16&9^11#9*82@
+cha|1|chat_history!20&5^19#9*51@
+cle|2|clear!18&5^79#9*50@cleanup!16&9^25#9*82@
+cli|1|client!21&13^10#9*115@
+err|1|error!19&3^17#9*34@
+gra|6|graph!20&5^20#9*51@graph!22&5^57#13*51@graph!23&5^86#9*51@graph!24&5^95#9*51@graph!25&9^9#9*83@graph!26&9^17#9*83@
+ima|2|images!20&5^17#9*51@images!22&5^29#9*51@
+inf|2|info!19&3^20#9*34@info!18&5^71#9*50@
+loa|1|load!18&5^23#9*50@
+mes|1|message!19&3^11#9*34@
+mod|2|model!27&1^3#9*19@model!21&13^11#9*115@
+nam|2|name!20&5^18#9*51@name!22&5^34#9*51@
+ope|1|openai!20&5^15#9*51@
+pro|1|prompt!19&3^8#9*34@
+que|1|query!16&9^20#9*82@
+reg|1|regenerate_graph!18&5^82#9*50@
+run|1|run!17&1^6#9*18@
+sho|1|show_welcome!19&3^3#9*34@
+shu|1|shutdown!18&5^89#9*50@
+tex|2|text!20&5^16#9*51@text!22&5^28#9*51@
+vie|1|view!27&1^4#9*19@
+wor|3|working_dir!20&5^21#9*51@working_dir!22&5^56#13*51@working_dir!25&9^8#9*83@
+-- END TREE

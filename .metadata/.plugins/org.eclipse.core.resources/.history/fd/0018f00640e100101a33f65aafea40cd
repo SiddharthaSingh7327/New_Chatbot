@@ -1,0 +1,22 @@
+class CLIView:
+    def show_welcome(self):
+        print("=" * 60)
+        print(" DOCUMENT Q&A CHATBOT (MVC, OpenAI)")
+        print("=" * 60)
+
+    def prompt(self) -> str:
+        return input("\nAsk me anything: ").strip()
+
+    def message(self, msg: str):
+        print(msg)
+
+    def answer(self, text: str):
+        print("\nAnswer:\n" + text)
+
+    def error(self, msg: str):
+        print("Error:", msg)
+
+    def info(self, data: dict):
+        print("\nDocument Info:")
+        for k, v in data.items():
+            print(f"  {k}: {v}")

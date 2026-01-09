@@ -1,0 +1,9 @@
+MODULES_MANAGER_V3
+controller|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/controller.py
+main|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/main.py
+model|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/model.py
+services.__init__|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/__init__.py
+services.extractors|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/extractors.py
+services.graphrag_service|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/graphrag_service.py
+services.openai_service|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/services/openai_service.py
+view|/Users/siddharthasingh/Desktop/Winter_Project/Chatbot/view.py
